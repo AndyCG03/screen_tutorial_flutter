@@ -235,7 +235,7 @@ flutter run
 
 ## Licencia
 
-Este proyecto está bajo la **Licencia MIT**.
+Este proyecto está bajo la [licencia MIT](LICENSE).
 
 ## Recursos Útiles
 
