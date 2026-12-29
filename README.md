@@ -1,4 +1,10 @@
-# 🎬 Flutter Tutorial con Animaciones Lottie
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AndyCG03/andy_clemente_portfolio/main/public/projects/card-flutter-tutorial.webp" alt="Flutter Tutorial" width="100%">
+</p>
+
+<h1 align="center">Flutter Tutorial</h1>
+
+<p align="center">Onboarding para apps Flutter con animaciones Lottie interactivas</p>
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.19+-blue.svg)](https://flutter.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -9,17 +15,17 @@ Un sistema completo de **tutorial/onboarding** para aplicaciones Flutter con ani
 ## Demo
 ![Demo de la aplicación](example.gif)
 
-## ✨ Características Principales
+## Características Principales
 
-✅ **7 pantallas de tutorial** pre-configuradas  
-✅ **35+ animaciones Lottie** incluidas  
-✅ **Interactividad completa** (hover effects)  
-✅ **Diseño responsive** y adaptable  
-✅ **Código modular** y fácil de personalizar  
-✅ **Soporte multiplataforma** (Android, iOS, Web)  
-✅ **Licencia MIT** - Uso libre y gratuito
+- **7 pantallas de tutorial** pre-configuradas  
+- **35+ animaciones Lottie** incluidas  
+- **Interactividad completa** (hover effects)  
+- **Diseño responsive** y adaptable  
+- **Código modular** y fácil de personalizar  
+- **Soporte multiplataforma** (Android, iOS, Web)  
+- **Licencia MIT** - Uso libre y gratuito
 
-## 🚀 Comenzando Rápidamente
+## Comenzando Rápidamente
 
 ### 1. Requisitos Previos
 ```bash
@@ -63,7 +69,7 @@ class MyApp extends StatelessWidget {
 }
 ```
 
-## 🏗️ Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 lib/
@@ -72,15 +78,14 @@ lib/
 │       ├── AppColors.dart      # 🎨 Paleta de colores
 │       └── Lotties.dart        # 📁 Rutas de animaciones
 ├── widget/
-│   └── HoverLottieAnimation.dart # 🖱️ Widget interactivo
+│   └── hoverLottieAnimation.dart # 🖱️ Widget interactivo
 └── tutorial/
     ├── data_tutorial.dart  # 📋 Contenido del tutorial
     └── TutorialPage.dart # 🖼️ Pantalla principal
     
 ```
 
-
-## 🖱️ Widget Interactivo
+## Widget Interactivo
 
 ### HoverLottieAnimation
 ```dart
@@ -95,12 +100,12 @@ HoverLottieAnimation(
 ```
 
 **Características:**
-- ▶️ **Animación inicial** automática
-- 🔄 **Replay al hacer hover**
-- 🛡️ **Manejo seguro** con `mounted` checks
-- 🗑️ **Liberación correcta** de recursos
+- ▶ **Animación inicial** automática
+- **Replay al hacer hover**
+- **Manejo seguro** con `mounted` checks
+- **Liberación correcta** de recursos
 
-## 📦 Personalización
+## Personalización
 
 ### 1. Modificar Contenido
 ```dart
@@ -132,9 +137,9 @@ class AppColors {
 }
 ```
 
-## 🎯 ¿Dónde Conseguir Animaciones Lottie?
+## ¿Dónde Conseguir Animaciones Lottie?
 
-### 🏆 Mejores Plataformas Gratuitas
+### Mejores Plataformas Gratuitas
 
 | Plataforma | Animaciones Gratis | Formato | Destacado |
 |------------|-------------------|---------|-----------|
@@ -144,14 +149,14 @@ class AppColors {
 | **Icons8** | 2,000+ | `.json` | Categorizadas |
 | **Creattie** | Colecciones temáticas | `.json` | Diseño profesional |
 
-### 🔍 Enlaces Directos
+### Enlaces Directos
 
 1. **[LottieFiles Community](https://lottiefiles.com/community)** - Busca "flutter", "onboarding", "tutorial"
 2. **[Lordicon Free Icons](https://lordicon.com/icons/free)** - Icons animados gratuitos
 3. **[IconScout Lottie](https://iconscout.com/lottie-animations)** - Filtra por "Free"
 4. **[Icons8 Lottie](https://icons8.com/lottie)** - 2,000+ animaciones gratis
 
-### 💡 Tips para Elegir Animaciones
+### Tips para Elegir Animaciones
 
 1. **Tamaño**: Prefiere archivos < 500KB
 2. **Estilo**: Mantén consistencia visual
@@ -159,9 +164,9 @@ class AppColors {
 4. **Licencia**: Verifica uso comercial gratuito
 5. **Rendimiento**: Prueba en dispositivos antiguos
 
-## 🛠️ Solución de Problemas
+## Solución de Problemas
 
-### ❌ Error: "FrameRate.max no existe"
+### Error: "FrameRate.max no existe"
 ```dart
 // ❌ INCORRECTO
 frameRate: FrameRate.max,
@@ -170,7 +175,7 @@ frameRate: FrameRate.max,
 frameRate: const FrameRate(60),  // O elimina esta línea
 ```
 
-### ❌ Error: "Navigator operation requested..."
+### Error: "Navigator operation requested..."
 **Problema**: El `context` no tiene un `Navigator` como ancestro.
 **Solución**: Usa un widget separado o `Builder`:
 ```dart
@@ -186,7 +191,7 @@ Builder(
 )
 ```
 
-### ⚡ Optimización de Rendimiento
+### Optimización de Rendimiento
 ```dart
 Lottie.asset(
   'assets/animation.json',
@@ -195,16 +200,16 @@ Lottie.asset(
 )
 ```
 
-## 📱 Demo en Acción
+## Demo en Acción
 
 Para probar el tutorial inmediatamente:
 
 ```bash
 # Clona el repositorio
-git clone https://github.com/tu-usuario/flutter-tutorial-lottie.git
+git clone https://github.com/AndyCG03/screen_tutorial_flutter.git
 
 # Navega al directorio
-cd flutter-tutorial-lottie
+cd screen_tutorial_flutter
 
 # Instala dependencias
 flutter pub get
@@ -213,7 +218,7 @@ flutter pub get
 flutter run
 ```
 
-## 🤝 Contribuir
+## Contribuir
 
 ¡Contribuciones son bienvenidas!
 
@@ -223,46 +228,33 @@ flutter run
 4. **Push** a la rama (`git push origin feature/nueva-funcionalidad`)
 5. Abre un **Pull Request**
 
-### 🎨 Agregar Nuevas Animaciones
+### Agregar Nuevas Animaciones
 1. Sube archivos `.json` a `assets/lottie/`
 2. Actualiza `Lotties.dart` con nuevas referencias
 3. Añade ejemplos en `data_tutorial.dart`
 
-## 📄 Licencia
+## Licencia
 
-Este proyecto está bajo la **Licencia MIT**. Ver el archivo [LICENSE](LICENSE) para más detalles.
+Este proyecto está bajo la **Licencia MIT**.
 
-```
-MIT License © 2024
-
-Permisos:
-✅ Uso comercial
-✅ Modificación
-✅ Distribución
-✅ Uso privado
-
-Restricciones:
-❌ Responsabilidad
-❌ Garantía
-```
-
-## 🔗 Recursos Útiles
+## Recursos Útiles
 
 - [Documentación Oficial de Lottie para Flutter](https://pub.dev/packages/lottie)
 - [Ejemplos de Animaciones Lottie](https://lottiefiles.com/featured)
 - [Guía de Mejores Prácticas en Flutter](https://flutter.dev/docs)
 - [Comunidad Flutter en Español](https://flutter-es.io/)
 
-## 📞 Soporte
+## Soporte
 
 ¿Encontraste un error o tienes una pregunta?
 
 1. **Issues**: [Reportar un problema](https://github.com/AndyCG03/screen_tutorial_flutter/issues)
 2. **Discusiones**: [Foro de la comunidad](https://github.com/AndyCG03/screen_tutorial_flutter/discussions)
-3. **Contacto**: `andyclmentegago@gmail.com`
+3. **Contacto**: `ing.andyclemente@gmail.com`
 
 ---
 
-**⭐ Si este proyecto te fue útil, ¡dale una estrella en GitHub!**
-
-> *"Las mejores aplicaciones no solo funcionan bien, sino que también se explican bien."*
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
